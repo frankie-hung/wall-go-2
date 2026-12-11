@@ -1,0 +1,8 @@
+{
+  "name": "wall-go-ii",
+  "private": true,
+  "description": "Two-player hotseat Wall Go II. Open index.html. No build step.",
+  "scripts": {
+    "test": "node tests/logic.test.js"
+  }
+}
